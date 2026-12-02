@@ -1,12 +1,12 @@
 {
-    "version": "0.6.0",
+    "version": "0.7.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/d0mkaaa/gopull/releases/download/v0.6.0/gopull_0.6.0_windows_amd64.zip",
+            "url": "https://github.com/d0mkaaa/gopull/releases/download/v0.7.0/gopull_0.7.0_windows_amd64.zip",
             "bin": [
                 "gopull.exe"
             ],
-            "hash": "f872f22cff08d044e9e1a45583e2b75f26d576c539b46ba7823c3918b1e9504d"
+            "hash": "9ca7f53f53585bf928e3e7523087980bcf3f4157a70e7d2f4c9b1b9428052925"
         }
     },
     "homepage": "https://github.com/d0mkaaa/gopull",
